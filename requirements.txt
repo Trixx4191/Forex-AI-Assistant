@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+ta
+joblib
+matplotlib
+requests
+oandapyV20
+cryptography
+python-dotenv
+

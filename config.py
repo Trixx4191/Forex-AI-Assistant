@@ -1,0 +1,13 @@
+# Market Settings
+SYMBOL = "EUR_USD"
+GRANULARITY = "M5"
+CANDLE_COUNT = 5000
+
+# Model Settings
+FEATURE_COLUMNS = ['rsi', 'ema_50', 'atr']
+FUTURE_PERIOD = 5
+BUY_THRESHOLD = 0.6
+SELL_THRESHOLD = 0.4
+
+# Risk Settings
+RISK_PER_TRADE = 0.01
