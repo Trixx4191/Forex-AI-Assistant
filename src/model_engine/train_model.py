@@ -9,7 +9,6 @@ from src.security_engine.encryption import encrypt_file
 
 DATA_PATH = "data/features/EURUSD_M5_features.csv"
 MODEL_PATH = "models/random_forest_fx.pkl"
-encrypt_file(MODEL_PATH, password="UltraSecureQuantKey")
 os.makedirs("models", exist_ok=True)
 
 def train():
@@ -36,6 +35,8 @@ def train():
 
     joblib.dump(model, MODEL_PATH)
     print(f"Model saved to {MODEL_PATH}")
+
+    encrypt_file(MODEL_PATH, password="UltraSecureQuantKey")
 
 if __name__ == "__main__":
     train()
